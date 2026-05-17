@@ -1,0 +1,6 @@
+names:
+- cat
+nc: 1
+test: ./test.txt
+train: ./train.txt
+val: ./val.txt
