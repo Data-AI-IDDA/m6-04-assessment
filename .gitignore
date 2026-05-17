@@ -1,0 +1,21 @@
+# Dataset folders
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*-checkpoint.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Ultralytics run outputs
+runs/
+
+# Local pretrained/downloaded weights
+yolo26n.pt
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
