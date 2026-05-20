@@ -1,0 +1,12 @@
+# Dataset (do not commit)
+data/
+
+runs/cats_v1-2/
+runs/cats_v1-5/weights/last.pt
+
+yolo26n.pt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
