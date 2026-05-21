@@ -1,0 +1,15 @@
+data/
+
+# Ignore all .pt files by default
+*.pt
+
+# Unignore the best checkpoint
+!runs/cats_v1/weights/best.pt
+
+# Ignore the runs directory but allow the path to best.pt
+runs/**/*
+!runs/cats_v1/
+!runs/cats_v1/weights/
+!runs/cats_v1/weights/best.pt
+
+inspect_data.py
