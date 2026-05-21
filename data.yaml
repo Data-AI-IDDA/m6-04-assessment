@@ -1,0 +1,6 @@
+path: /content/drive/MyDrive/Menim_Taskim
+train: train.txt
+val: val.txt
+test: test.txt
+names:
+  0: cat
