@@ -1,0 +1,7 @@
+path: C:\Users\TEXNO\PycharmProjects\Ironhack\assessments\m6-04-assessment
+train: train.txt
+val: val.txt
+test: test.txt
+
+names:
+  0: cat
