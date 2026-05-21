@@ -1,0 +1,6 @@
+names:
+  0: cat
+path: e:\.ironhack\m6-04-assessment\data\DATA_CLEAN
+test: test.txt
+train: train.txt
+val: val.txt
