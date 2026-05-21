@@ -1,0 +1,6 @@
+DATA_CLEAN/
+runs/
+yolo26n.pt
+yolo26s.pt
+*.cache
+*.pt
