@@ -1,0 +1,23 @@
+# Dataset
+images/
+labels/
+
+# YOLO training artefacts
+yolo26*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Cache files
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
