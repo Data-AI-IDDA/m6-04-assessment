@@ -1,0 +1,20 @@
+# Dataset must not be committed
+data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Keep only best checkpoint from YOLO runs
+runs/**/*
+!runs/
+!runs/cats_v1/
+!runs/cats_v1/weights/
+!runs/cats_v1/weights/best.pt
+
+# Large exports / artifacts
+*.onnx
+*.engine
+*.tflite
+*.mlpackage
