@@ -1,0 +1,6 @@
+path: /content/data/DATA_CLEAN
+train: train.txt
+val: val.txt
+test: test.txt
+names:
+  0: cat
