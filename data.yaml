@@ -1,4 +1,4 @@
-path: /content/drive/MyDrive/Menim_Taskim
+path: /content/drive/MyDrive/cat_detection_dataset/DATA_CLEAN
 train: train.txt
 val: val.txt
 test: test.txt
