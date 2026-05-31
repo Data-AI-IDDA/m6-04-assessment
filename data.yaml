@@ -1,6 +1,5 @@
-path: ./data
-train: DATA_CLEAN/train.txt
-val: DATA_CLEAN/val.txt
-test: DATA_CLEAN/test.txt
+train: C:/Users/viktus/Desktop/for_labs/module6/m6-04-assessment/data/DATA_CLEAN/train.txt
+val: C:/Users/viktus/Desktop/for_labs/module6/m6-04-assessment/data/DATA_CLEAN/val.txt
+test: C:/Users/viktus/Desktop/for_labs/module6/m6-04-assessment/data/DATA_CLEAN/test.txt
 names:
   0: cat
