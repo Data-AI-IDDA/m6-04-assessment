@@ -1,0 +1,31 @@
+cat > .gitignore <<'EOF'
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local datasets - DO NOT COMMIT
+data/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# YOLO / training outputs
+runs/
+wandb/
+
+# Auto-downloaded pretrained weights
+yolo26*.pt
+
+# Large model exports / artifacts
+*.onnx
+*.engine
+*.tflite
+
+# OS/editor
+.DS_Store
+.vscode/
+EOF
