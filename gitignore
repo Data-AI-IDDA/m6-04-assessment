@@ -1,0 +1,78 @@
+# ─────────────────────────────────────────
+# Model Weights  (large binary files)
+# ─────────────────────────────────────────
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+
+# ─────────────────────────────────────────
+# YOLO Training Output
+# ─────────────────────────────────────────
+runs/
+
+# ─────────────────────────────────────────
+# Dataset & Data Folder  (too large for Git)
+# ─────────────────────────────────────────
+data/
+*.zip
+*.tar
+*.tar.gz
+*.csv
+
+# ─────────────────────────────────────────
+# Google Drive Mount  (Colab-specific)
+# ─────────────────────────────────────────
+drive/
+
+# ─────────────────────────────────────────
+# Colab / System Config
+# ─────────────────────────────────────────
+.config/
+
+# ─────────────────────────────────────────
+# Python Cache
+# ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ─────────────────────────────────────────
+# Jupyter Notebook Checkpoints
+# ─────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ─────────────────────────────────────────
+# Virtual Environments
+# ─────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─────────────────────────────────────────
+# OS & Editor Junk
+# ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ─────────────────────────────────────────
+# What TO keep (override rules above)
+# ─────────────────────────────────────────
+# Keep the config yaml — it's small and needed
+!data.yaml
+
+# Keep task output images — needed for README/report
+!task1_gt_boxes.png
+!task3_training_curves.png
+!task5_1_predictions.png
+!task5_2_gt_vs_pred.png
+!task5_3_failure_cases.png
