@@ -1,6 +1,7 @@
-path: ./data
-train: DATA_CLEAN/train.txt
-val: DATA_CLEAN/val.txt
-test: DATA_CLEAN/test.txt
+path: /content
+train: train.txt
+val: val.txt
+test: test.txt
+
 names:
   0: cat
